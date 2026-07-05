@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  padding: 0;
+  /* Creates a subtle spotlight effect in the center of the screen */
+  background: radial-gradient(circle at center, #1a1a1a 0%, #000000 100%);
+  color: #D4AF37; 
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Gold Gradient for that bottom border on your business card */
+.gold-gradient {
+  background: linear-gradient(to right, #996515, #D4AF37, #996515);
+}
